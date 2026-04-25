@@ -1,15 +1,6 @@
-import { StyleSheet, Text, View } from "react-native";
-
-function Navbar() {
-  return (
-    <View style={styles.navbar}>
-      <Text style={styles.logo}>SERENA</Text>
-      <View style={styles.navRight}>
-        <Text style={styles.link}>Profile</Text>
-      </View>
-    </View>
-  );
-}
+import Navbar from "@/components/Navbar";
+import { styles } from "@/styles/global";
+import { Text, View } from "react-native";
 
 export default function Index() {
   return (
@@ -22,47 +13,3 @@ export default function Index() {
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: "#94d5f3",
-  },
-
-  navbar: {
-    height: 100,
-    paddingHorizontal: 35,
-    paddingTop: 35,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-    backgroundColor: "#94d5f3",
-  },
-
-  logo: {
-    color: "#fff",
-    fontSize: 18,
-    fontWeight: "bold",
-  },
-
-  navRight: {
-    flexDirection: "row",
-    gap: 15,
-  },
-
-  link: {
-    color: "#cbd5e1",
-    fontSize: 14,
-  },
-
-  content: {
-    flex: 1,
-    justifyContent: "center",
-    alignItems: "center",
-  },
-
-  title: {
-    fontSize: 16,
-    color: "#111",
-  },
-});

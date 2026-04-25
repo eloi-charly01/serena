@@ -1,5 +1,5 @@
 import Navbar from "@/components/Navbar";
-import { styles } from "@/styles/global";
+import { styles } from "@/Constants/global";
 import { Text, View } from "react-native";
 
 export default function Suivi() {

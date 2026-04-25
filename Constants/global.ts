@@ -39,4 +39,10 @@ export const styles = StyleSheet.create({
     fontSize: 16,
     color: "#111",
   },
+
+  headTitlePage: {
+    fontSize: 18,
+    fontWeight: "bold",
+    marginVertical: 10,
+  },
 });

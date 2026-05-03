@@ -8,7 +8,6 @@ export const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    backgroundColor: "#BAD0D7",
   },
   logo: {
     color: "#065210",
@@ -98,5 +97,44 @@ export const styles = StyleSheet.create({
   itemTitle: {
     fontSize: 26,
     fontWeight: "500",
+  },
+
+  // Mediter section
+  titleMedit: {
+    fontSize: 38,
+    fontWeight: "600",
+  },
+  buttonAction: {
+    paddingVertical: 15,
+    paddingHorizontal: 30,
+    backgroundColor: "#2b7060ee",
+    borderRadius: 30,
+    fontWeight: "500",
+    fontSize: 18,
+    color: "#fff",
+    textAlign: "center",
+  },
+  cardMeditationSession: {
+    backgroundColor: "#fff",
+    padding: 15,
+    borderRadius: 12,
+    marginBottom: 10,
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    gap: 15,
+  },
+  itemMeditation: {
+    fontSize: 90,
+    marginBottom: 10,
+    textAlign: "center",
+  },
+  itemMeditTitle: {
+    fontSize: 30,
+    fontWeight: "500",
+  },
+  itemTime: {
+    fontSize: 16,
+    color: "#666",
   },
 });

@@ -1,3 +1,5 @@
+import { Session } from "@/types/MedtiationType";
+
 export const discoverItems = [
   {
     title: "Méditations Calmes",
@@ -40,4 +42,31 @@ export const moods: { emojie: string; label: string }[] = [
   { emojie: "😄", label: "Bien" },
   { emojie: "😄", label: "Heureux" },
   { emojie: "🤩", label: "Inspiré" },
+];
+
+export const meditationSessions: Session[] = [
+  {
+    title: "Sommeil paisible",
+    icon: "moon",
+    time: "15 min",
+    isActive: true,
+  },
+  {
+    title: "Gestion du stress",
+    icon: "leaf",
+    time: "10 min",
+    isActive: false,
+  },
+  {
+    title: "Anxiété Légère",
+    icon: "cloud-outline",
+    time: "8 min",
+    isActive: false,
+  },
+  {
+    title: "Auto Hypnose",
+    icon: "eye",
+    time: "10 min",
+    isActive: false,
+  },
 ];

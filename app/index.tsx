@@ -7,7 +7,7 @@ import { ScrollView, Text, View } from "react-native";
 export default function Index() {
   return (
     <View style={styles.HomeBlockOne}>
-      <Navbar />
+      <Navbar navColor="#BAD0D7" />
       <ScrollView contentContainerStyle={{ paddingBottom: 60 }}>
         <View style={styles.p20}>
           <View>

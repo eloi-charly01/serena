@@ -17,7 +17,7 @@ export default function Mediter() {
               alignItems: "center",
             }}
           >
-            <Text style={styles.titleMedit}>Méditer</Text>
+            <Text style={styles.titlePage}>Méditer</Text>
             <TouchableOpacity>
               <Text style={styles.buttonAction}>Voir tout</Text>
             </TouchableOpacity>

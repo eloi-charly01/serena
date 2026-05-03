@@ -61,6 +61,22 @@ export const styles = StyleSheet.create({
   p20: {
     padding: 20,
   },
+  p10: {
+    padding: 10,
+  },
+
+  pv20: {
+    paddingVertical: 20,
+  },
+  pv10: {
+    paddingVertical: 10,
+  },
+  pt10: {
+    paddingTop: 10,
+  },
+  pt20: {
+    paddingTop: 20,
+  },
   discoverContent: {
     backgroundColor: "#fff",
     paddingTop: 20,
@@ -100,7 +116,7 @@ export const styles = StyleSheet.create({
   },
 
   // Mediter section
-  titleMedit: {
+  titlePage: {
     fontSize: 38,
     fontWeight: "600",
   },
@@ -136,5 +152,14 @@ export const styles = StyleSheet.create({
   itemTime: {
     fontSize: 16,
     color: "#666",
+  },
+  textArea: {
+    backgroundColor: "#fff",
+    padding: 10,
+    borderColor: "#BAD0D7",
+    borderRadius: 12,
+    borderWidth: 2,
+    height: 150,
+    fontSize: 20,
   },
 });

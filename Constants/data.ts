@@ -5,7 +5,7 @@ export const discoverItems = [
     emojie: "🧘‍♂️",
   },
   {
-    title: "Journales des gratitudes",
+    title: "Journal de gratitudes",
     description: "Exprimez votre gratitude et cultivez la positivité.",
     emojie: "📝",
   },
@@ -32,4 +32,12 @@ export const discoverItems = [
       "Améliorez votre sommeil avec nos pistes de relaxation nocturne.",
     emojie: "😴",
   },
+];
+
+export const moods: { emojie: string; label: string }[] = [
+  { emojie: "😔", label: "Triste" },
+  { emojie: "😐", label: "Neutre" },
+  { emojie: "😄", label: "Bien" },
+  { emojie: "😄", label: "Heureux" },
+  { emojie: "🤩", label: "Inspiré" },
 ];

@@ -8,11 +8,11 @@ export const styles = StyleSheet.create({
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
-    backgroundColor: "#94d5f3",
+    backgroundColor: "#BAD0D7",
   },
   logo: {
-    color: "#fff",
-    fontSize: 18,
+    color: "#065210",
+    fontSize: 25,
     fontWeight: "bold",
   },
 
@@ -23,10 +23,6 @@ export const styles = StyleSheet.create({
   link: {
     color: "#cbd5e1",
     fontSize: 14,
-  },
-  container: {
-    flex: 1,
-    backgroundColor: "#94d5f3",
   },
 
   content: {
@@ -44,5 +40,63 @@ export const styles = StyleSheet.create({
     fontSize: 18,
     fontWeight: "bold",
     marginVertical: 10,
+  },
+
+  IconPerson: {
+    backgroundColor: "#eaedee",
+    padding: 5,
+    borderRadius: 50,
+  },
+  paragraph: {
+    fontSize: 20,
+  },
+  titleBold: {
+    marginVertical: 20,
+    fontSize: 48,
+    fontWeight: "500",
+  },
+
+  HomeBlockOne: {
+    backgroundColor: "#BAD0D7",
+  },
+  p20: {
+    padding: 20,
+  },
+  discoverContent: {
+    backgroundColor: "#fff",
+    paddingTop: 20,
+    paddingBottom: 50,
+    paddingHorizontal: 20,
+    borderRadius: 50,
+    borderColor: "#BAD0D7",
+    borderWidth: 1,
+  },
+
+  // Discover styles
+  titleDiscover: {
+    fontSize: 30,
+    fontWeight: "600",
+    marginVertical: 20,
+  },
+  flex: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "space-between",
+  },
+  card: {
+    backgroundColor: "#eeeeeede",
+    padding: 20,
+    borderRadius: 10,
+    marginBottom: 20,
+    width: "48%",
+  },
+  itemEmojie: {
+    fontSize: 44,
+    marginBottom: 10,
+    textAlign: "center",
+  },
+  itemTitle: {
+    fontSize: 26,
+    fontWeight: "500",
   },
 });

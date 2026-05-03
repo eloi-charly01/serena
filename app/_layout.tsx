@@ -1,7 +1,7 @@
-import { IconSymbol } from "@/components/icon-symbol.ios";
 import { Colors } from "@/Constants/theme";
 import { Tabs } from "expo-router";
 import { StyleSheet, useColorScheme, View } from "react-native";
+import Icon from "react-native-vector-icons/Ionicons";
 
 export default function RootLayout() {
   const colorScheme = useColorScheme();
@@ -17,8 +17,8 @@ export default function RootLayout() {
           name="index"
           options={{
             title: "Acceuil",
-            tabBarIcon: ({ color }) => (
-              <IconSymbol size={28} name="house.fill" color={color} />
+            tabBarIcon: ({ color, size }) => (
+              <Icon size={28} name="home-outline" color={color} />
             ),
           }}
         />
@@ -26,8 +26,8 @@ export default function RootLayout() {
           name="mediter"
           options={{
             title: "Méditer",
-            tabBarIcon: ({ color }) => (
-              <IconSymbol size={28} name="paperplane.fill" color={color} />
+            tabBarIcon: ({ color, size }) => (
+              <Icon size={28} name="paper-plane-outline" color={color} />
             ),
           }}
         />
@@ -35,8 +35,8 @@ export default function RootLayout() {
           name="journal"
           options={{
             title: "Journal",
-            tabBarIcon: ({ color }) => (
-              <IconSymbol size={28} name="book.fill" color={color} />
+            tabBarIcon: ({ color, size }) => (
+              <Icon size={28} name="book-outline" color={color} />
             ),
           }}
         />
@@ -44,8 +44,8 @@ export default function RootLayout() {
           name="suivi"
           options={{
             title: "Suivi",
-            tabBarIcon: ({ color }) => (
-              <IconSymbol size={28} name="chart.bar.fill" color={color} />
+            tabBarIcon: ({ color, size }) => (
+              <Icon size={28} name="bar-chart-outline" color={color} />
             ),
           }}
         />

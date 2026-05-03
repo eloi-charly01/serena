@@ -1,45 +1,30 @@
+import Discover from "@/components/Discover";
+import MoodRow from "@/components/MoodRow";
 import Navbar from "@/components/Navbar";
-import { discoverItems } from "@/Constants/data";
 import { styles } from "@/Constants/global";
 import { ScrollView, Text, View } from "react-native";
 
 export default function Index() {
   return (
-    <View style={styles.container}>
+    <View style={styles.HomeBlockOne}>
       <Navbar />
-
-      <ScrollView contentContainerStyle={{ padding: 20 }}>
-        <View>
-          <Text>Prioriser votre santé mental avec Serena App</Text>
-        </View>
-        <View style={styles.headTitlePage}>
-          <Text>Comment vous sentez-vous aujourd'hui ? </Text>
-        </View>
-        <View>
-          <Text>Triste | Neutre | Bien | Heureux | Inspirée</Text>
-        </View>
-        <View>
+      <ScrollView contentContainerStyle={{ paddingBottom: 60 }}>
+        <View style={styles.p20}>
           <View>
-            <Text>Découvrirr</Text>
+            <Text style={styles.paragraph}>
+              Prenez soin de votre santé mentale avec Serena, votre compagnon
+              quotidien pour cultiver la sérénité
+            </Text>
           </View>
           <View>
-            {discoverItems.map((item, index) => (
-              <View key={index}>
-                <View>
-                  <Text>{item.title}</Text>
-                </View>
-                <View>
-                  <Text>{item.description}</Text>
-                </View>
-                <View>
-                  <Text>{item.emojie}</Text>
-                </View>
-              </View>
-            ))}
+            <Text style={styles.titleBold}>
+              Comment vous sentez-vous aujourd'hui ?
+            </Text>
           </View>
+          <MoodRow />
         </View>
-        <View style={styles.content}>
-          <Text style={styles.title}>Page Home page</Text>
+        <View style={styles.discoverContent}>
+          <Discover />
         </View>
       </ScrollView>
     </View>

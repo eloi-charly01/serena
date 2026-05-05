@@ -1,24 +1,6 @@
 import { StyleSheet } from "react-native";
 
 export const styles = StyleSheet.create({
-  navbar: {
-    height: 100,
-    paddingHorizontal: 35,
-    paddingTop: 35,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "space-between",
-  },
-  logo: {
-    color: "#065210",
-    fontSize: 25,
-    fontWeight: "bold",
-  },
-
-  navRight: {
-    flexDirection: "row",
-    gap: 15,
-  },
   link: {
     color: "#cbd5e1",
     fontSize: 14,
@@ -40,23 +22,13 @@ export const styles = StyleSheet.create({
     fontWeight: "bold",
     marginVertical: 10,
   },
-
-  IconPerson: {
-    backgroundColor: "#eaedee",
-    padding: 5,
-    borderRadius: 50,
-  },
   paragraph: {
-    fontSize: 20,
+    fontSize: 14,
   },
   titleBold: {
-    marginVertical: 20,
-    fontSize: 48,
+    marginVertical: 10,
+    fontSize: 20,
     fontWeight: "500",
-  },
-
-  HomeBlockOne: {
-    backgroundColor: "#BAD0D7",
   },
   p20: {
     padding: 20,
@@ -77,22 +49,7 @@ export const styles = StyleSheet.create({
   pt20: {
     paddingTop: 20,
   },
-  discoverContent: {
-    backgroundColor: "#fff",
-    paddingTop: 20,
-    paddingBottom: 50,
-    paddingHorizontal: 20,
-    borderRadius: 50,
-    borderColor: "#BAD0D7",
-    borderWidth: 1,
-  },
-
   // Discover styles
-  titleDiscover: {
-    fontSize: 30,
-    fontWeight: "600",
-    marginVertical: 20,
-  },
   flex: {
     flexDirection: "row",
     flexWrap: "wrap",
@@ -105,19 +62,10 @@ export const styles = StyleSheet.create({
     marginBottom: 20,
     width: "48%",
   },
-  itemEmojie: {
-    fontSize: 44,
-    marginBottom: 10,
-    textAlign: "center",
-  },
-  itemTitle: {
-    fontSize: 26,
-    fontWeight: "500",
-  },
 
   // Mediter section
   titlePage: {
-    fontSize: 38,
+    fontSize: 25,
     fontWeight: "600",
   },
   buttonAction: {
@@ -130,28 +78,10 @@ export const styles = StyleSheet.create({
     color: "#fff",
     textAlign: "center",
   },
-  cardMeditationSession: {
-    backgroundColor: "#fff",
-    padding: 15,
-    borderRadius: 12,
-    marginBottom: 10,
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-    gap: 15,
-  },
   itemMeditation: {
     fontSize: 90,
     marginBottom: 10,
     textAlign: "center",
-  },
-  itemMeditTitle: {
-    fontSize: 30,
-    fontWeight: "500",
-  },
-  itemTime: {
-    fontSize: 16,
-    color: "#666",
   },
   textArea: {
     backgroundColor: "#fff",

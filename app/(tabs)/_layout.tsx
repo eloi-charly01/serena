@@ -17,8 +17,12 @@ export default function RootLayout() {
           name="index"
           options={{
             title: "Acceuil",
-            tabBarIcon: ({ color, size }) => (
-              <Icon size={28} name="home-outline" color={color} />
+            tabBarIcon: ({ color, size, focused }) => (
+              <Icon
+                size={size}
+                name={focused ? "home" : "home-outline"}
+                color={color}
+              />
             ),
           }}
         />
@@ -26,8 +30,12 @@ export default function RootLayout() {
           name="mediter"
           options={{
             title: "Méditer",
-            tabBarIcon: ({ color, size }) => (
-              <Icon size={28} name="paper-plane-outline" color={color} />
+            tabBarIcon: ({ color, size, focused }) => (
+              <Icon
+                size={size}
+                name={focused ? "paper-plane" : "paper-plane-outline"}
+                color={color}
+              />
             ),
           }}
         />
@@ -35,8 +43,12 @@ export default function RootLayout() {
           name="journal"
           options={{
             title: "Journal",
-            tabBarIcon: ({ color, size }) => (
-              <Icon size={28} name="book-outline" color={color} />
+            tabBarIcon: ({ color, size, focused }) => (
+              <Icon
+                size={size}
+                name={focused ? "book" : "book-outline"}
+                color={color}
+              />
             ),
           }}
         />
@@ -44,8 +56,12 @@ export default function RootLayout() {
           name="suivi"
           options={{
             title: "Suivi",
-            tabBarIcon: ({ color, size }) => (
-              <Icon size={28} name="bar-chart-outline" color={color} />
+            tabBarIcon: ({ color, size, focused }) => (
+              <Icon
+                size={size}
+                name={focused ? "bar-chart" : "bar-chart-outline"}
+                color={color}
+              />
             ),
           }}
         />

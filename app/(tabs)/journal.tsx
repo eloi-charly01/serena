@@ -10,14 +10,17 @@ import {
   TouchableOpacity,
   View,
 } from "react-native";
-import { useSafeAreaInsets } from "react-native-safe-area-context";
+import {
+  SafeAreaView,
+  useSafeAreaInsets,
+} from "react-native-safe-area-context";
 
 export default function Journal() {
   const [text, setText] = useState("");
   const insets = useSafeAreaInsets();
 
   return (
-    <View style={{ flex: 1, paddingBottom: insets.bottom - 40 }}>
+    <SafeAreaView style={{ flex: 1, paddingBottom: insets.bottom - 40 }}>
       <Navbar />
       <KeyboardAvoidingView
         behavior={Platform.OS === "ios" ? "padding" : "height"}
@@ -71,6 +74,6 @@ export default function Journal() {
           </TouchableOpacity>
         </View>
       </KeyboardAvoidingView>
-    </View>
+    </SafeAreaView>
   );
 }

@@ -2,13 +2,14 @@ import Discover from "@/components/Discover";
 import MoodRow from "@/components/MoodRow";
 import Navbar from "@/components/Navbar";
 import { styles } from "@/Constants/global";
-import { ScrollView, Text, View } from "react-native";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function Index() {
   return (
-    <View style={styles.HomeBlockOne}>
-      <Navbar navColor="#BAD0D7" />
-      <ScrollView contentContainerStyle={{ paddingBottom: 60 }}>
+    <SafeAreaView>
+      <Navbar navColor="#BAD0D7" showLogo={true} />
+      <ScrollView contentContainerStyle={styleSheet.HomeBlockOne}>
         <View style={styles.p20}>
           <View>
             <Text style={styles.paragraph}>
@@ -23,10 +24,14 @@ export default function Index() {
           </View>
           <MoodRow />
         </View>
-        <View style={styles.discoverContent}>
-          <Discover />
-        </View>
+        <Discover />
       </ScrollView>
-    </View>
+    </SafeAreaView>
   );
 }
+
+const styleSheet = StyleSheet.create({
+  HomeBlockOne: {
+    backgroundColor: "#BAD0D7",
+  },
+});

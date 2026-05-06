@@ -7,7 +7,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function Index() {
   return (
-    <SafeAreaView>
+    <SafeAreaView style={{ flex: 1, backgroundColor: "#fff" }}>
       <Navbar navColor="#BAD0D7" showLogo={true} />
       <ScrollView contentContainerStyle={styleSheet.HomeBlockOne}>
         <View style={styles.p20}>

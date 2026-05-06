@@ -29,7 +29,9 @@ const styleSheet = StyleSheet.create({
     borderTopLeftRadius: 50,
     borderTopRightRadius: 50,
     borderColor: "#BAD0D7",
-    borderWidth: 1,
+    borderTopWidth: 1,
+    borderLeftWidth: 1,
+    borderRightWidth: 1,
   },
   titleDiscover: {
     fontSize: 20,

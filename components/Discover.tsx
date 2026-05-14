@@ -1,9 +1,12 @@
-import { discoverItems } from "@/Constants/data";
 import { styles } from "@/Constants/global";
+import { router } from "expo-router";
 import React from "react";
-import { StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import { useSerenaStore } from "../store/useSerenaStore";
 
 export default function Discover() {
+  const discoverItems = useSerenaStore((state) => state.discoverItems);
+
   return (
     <View style={styleSheet.discoverContent}>
       <View>
@@ -11,10 +14,14 @@ export default function Discover() {
       </View>
       <View style={styles.flex}>
         {discoverItems.map((item, index) => (
-          <View key={index} style={styles.card}>
-            <Text style={styleSheet.itemEmojie}>{item.emojie}</Text>
+          <TouchableOpacity
+            key={item.id || index}
+            style={styles.card}
+            onPress={() => router.push(`/discover/${item.id}`)}
+          >
+            <Text style={styleSheet.itemEmojie}>{item.emoji}</Text>
             <Text style={styleSheet.itemTitle}>{item.title}</Text>
-          </View>
+          </TouchableOpacity>
         ))}
       </View>
     </View>

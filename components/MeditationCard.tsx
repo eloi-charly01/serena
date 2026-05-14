@@ -1,8 +1,28 @@
+import { useMeditationPlayerStore } from "@/features/meditation/playerStore";
 import { Session } from "@/types/MedtiationType";
 import { Ionicons } from "@expo/vector-icons";
-import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
+import {
+    ActivityIndicator,
+    StyleSheet,
+    Text,
+    TouchableOpacity,
+    View,
+} from "react-native";
 
 export default function MeditationCard({ session }: { session: Session }) {
+  const currentTrackTitle = useMeditationPlayerStore(
+    (state) => state.currentTrackTitle,
+  );
+  const isPlaying = useMeditationPlayerStore((state) => state.isPlaying);
+  const isLoading = useMeditationPlayerStore((state) => state.isLoading);
+  const togglePlayback = useMeditationPlayerStore(
+    (state) => state.togglePlayback,
+  );
+
+  const isCurrentTrack = currentTrackTitle === session.title;
+  const showLoading = isCurrentTrack && isLoading;
+  const iconName = isCurrentTrack && isPlaying ? "pause" : "play";
+
   return (
     <View style={styleSheet.cardMeditationSession}>
       <View style={{ flex: 4 }}>
@@ -14,16 +34,26 @@ export default function MeditationCard({ session }: { session: Session }) {
           <View style={styleSheet.cardMedia}>
             <Ionicons name="time" size={16} color="#666" />
             <View>
-              <Text style={styleSheet.itemTime}>{session.time} d</Text>
+              <Text style={styleSheet.itemTime}>{session.time}</Text>
             </View>
           </View>
-          <View style={styleSheet.buttonPlay}>
-            <TouchableOpacity>
-              <Text>
-                <Ionicons name="play" size={20} color="#2b7060ee" />
-              </Text>
-            </TouchableOpacity>
-          </View>
+
+          <TouchableOpacity
+            style={[
+              styleSheet.buttonPlay,
+              !session.streamUrl && styleSheet.buttonPlayDisabled,
+            ]}
+            onPress={() => {
+              void togglePlayback(session);
+            }}
+            disabled={!session.streamUrl || isLoading}
+          >
+            {showLoading ? (
+              <ActivityIndicator size="small" color="#2b7060ee" />
+            ) : (
+              <Ionicons name={iconName} size={20} color="#2b7060ee" />
+            )}
+          </TouchableOpacity>
         </View>
       </View>
     </View>
@@ -51,6 +81,13 @@ const styleSheet = StyleSheet.create({
     padding: 10,
     backgroundColor: "#eee",
     borderRadius: 30,
+    minWidth: 42,
+    minHeight: 42,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  buttonPlayDisabled: {
+    opacity: 0.5,
   },
   itemTime: {
     fontSize: 16,

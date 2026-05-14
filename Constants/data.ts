@@ -50,23 +50,27 @@ export const meditationSessions: Session[] = [
     icon: "moon",
     time: "15 min",
     isActive: true,
+    streamUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
   },
   {
     title: "Gestion du stress",
     icon: "leaf",
     time: "10 min",
     isActive: false,
+    streamUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
   },
   {
     title: "Anxiété Légère",
     icon: "cloud-outline",
     time: "8 min",
     isActive: false,
+    streamUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
   },
   {
     title: "Auto Hypnose",
     icon: "eye",
     time: "10 min",
     isActive: false,
+    streamUrl: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
   },
 ];
